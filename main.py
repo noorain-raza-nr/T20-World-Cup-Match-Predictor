@@ -591,6 +591,16 @@ with main_tabs[0]:
     </div>
     """, unsafe_allow_html=True)
 
+    # Professional footer with copyright
+    st.markdown("---")
+    st.markdown("""
+    <div style="text-align: center; padding: 1rem 0; color: #666; font-size: 14px;">
+        <p><strong>Designed, Engineered and Developed by Noorain Raza</strong></p>
+        <p style="font-size: 12px; margin-top: 0.5rem;">© 2024-2030 Noorain Raza. All Rights Reserved.</p>
+        <p style="font-size: 11px; color: #888;">Protected under International Copyright Law</p>
+    </div>
+    """, unsafe_allow_html=True)
+
 # Enhanced Match Predictor Tab
 with main_tabs[2]:
     display_enhanced_match_predictor(predictor, matches_df, player_analytics)
