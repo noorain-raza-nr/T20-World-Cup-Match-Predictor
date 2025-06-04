@@ -1,0 +1,42 @@
+{
+    "info": {
+        "dates": ["2024-01-05"],
+        "teams": ["England", "South Africa"],
+        "venue": "Lords Cricket Ground",
+        "outcome": {
+            "winner": "England"
+        },
+        "toss": {
+            "winner": "England",
+            "decision": "bowl"
+        }
+    },
+    "innings": [
+        {
+            "team": "South Africa",
+            "overs": [
+                {
+                    "deliveries": [
+                        {
+                            "runs": {"total": 155},
+                            "wickets": 7
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "team": "England",
+            "overs": [
+                {
+                    "deliveries": [
+                        {
+                            "runs": {"total": 158},
+                            "wickets": 5
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

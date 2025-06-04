@@ -1,0 +1,30 @@
+[project]
+name = "t20-cricket-predictor"
+version = "0.1.0"
+description = "Advanced T20 Cricket Analytics Platform with AI-powered predictions, real-time match data, and comprehensive player analytics"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=0.50.0",
+    "coverage>=7.6.12",
+    "matplotlib>=3.10.1",
+    "numpy>=2.2.3",
+    "openai>=1.65.3",
+    "pandas>=2.2.3",
+    "plotly>=6.0.0",
+    "pytest>=8.3.5",
+    "pytest-cov>=6.0.0",
+    "python-dotenv>=1.1.0",
+    "pytz>=2025.1",
+    "pyyaml>=6.0.2",
+    "requests>=2.32.3",
+    "schedule>=1.2.2",
+    "scikit-learn>=1.6.1",
+    "seaborn>=0.13.2",
+    "setuptools>=80.9.0",
+    "streamlit>=1.43.0",
+    "tqdm>=4.67.1",
+    "trafilatura>=2.0.0",
+    "twilio>=9.4.6",
+    "xgboost>=2.1.4",
+    "zipfile38>=0.0.3",
+]

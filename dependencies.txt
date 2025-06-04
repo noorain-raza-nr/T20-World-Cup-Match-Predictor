@@ -1,0 +1,40 @@
+# Core Web Framework
+streamlit>=1.43.0  # Interactive web interface (6 app tabs: Match Prediction, Tournament Simulation, etc.)
+
+# Data Processing and Analysis
+pandas>=2.2.3      # Data manipulation for 1,170 matches and 823 player records
+numpy>=2.2.3       # Numerical operations for feature engineering (17 match features)
+
+# Machine Learning Models
+scikit-learn>=1.6.1  # For Random Forest (player analysis), KMeans (player clustering), Linear Regression (run projections)
+xgboost>=2.1.4       # Primary match prediction model (68.03% accuracy, AUC: 0.74)
+
+# Data Visualization
+plotly>=6.0.0        # Interactive charts for win probability, feature importance, and performance metrics
+matplotlib>=3.10.1   # Static visualizations for model architecture diagrams
+seaborn>=0.13.2      # Statistical visualizations for model metrics and cross-validation results
+
+# Data Acquisition and Processing
+requests>=2.32.3     # API requests for fetching match data
+zipfile38>=0.0.3     # Handling compressed match data archives
+tqdm>=4.67.1         # Progress bars for data processing and model training operations
+trafilatura>=2.0.0   # Web scraping for supplementary cricket data
+pyyaml>=6.0.2        # Configuration files and data serialization
+
+# External APIs and Services
+anthropic>=0.50.0    # AI service integration
+openai>=1.65.3       # AI service integration
+twilio>=9.4.6        # SMS notifications for match alerts
+
+# Development and Testing
+coverage>=7.6.12     # Code coverage analysis
+pytest>=8.3.5       # Testing framework
+pytest-cov>=6.0.0   # Coverage plugin for pytest
+
+# Environment and Configuration
+python-dotenv>=1.1.0 # Environment variable management
+setuptools>=80.9.0   # Package setup utilities
+
+# Utilities and Scheduling
+schedule>=1.2.2      # Task scheduling for keep-alive functionality
+pytz>=2025.1         # Timezone handling for match scheduling

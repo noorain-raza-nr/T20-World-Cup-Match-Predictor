@@ -1,0 +1,42 @@
+{
+    "info": {
+        "dates": ["2024-01-01"],
+        "teams": ["India", "Australia"],
+        "venue": "Sydney Cricket Ground",
+        "outcome": {
+            "winner": "India"
+        },
+        "toss": {
+            "winner": "Australia",
+            "decision": "bat"
+        }
+    },
+    "innings": [
+        {
+            "team": "Australia",
+            "overs": [
+                {
+                    "deliveries": [
+                        {
+                            "runs": {"total": 165},
+                            "wickets": 8
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "team": "India",
+            "overs": [
+                {
+                    "deliveries": [
+                        {
+                            "runs": {"total": 168},
+                            "wickets": 4
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

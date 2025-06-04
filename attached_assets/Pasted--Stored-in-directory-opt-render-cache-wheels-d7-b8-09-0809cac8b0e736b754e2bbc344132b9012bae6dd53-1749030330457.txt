@@ -1,0 +1,37 @@
+  Stored in directory: /opt/render/.cache/wheels/d7/b8/09/0809cac8b0e736b754e2bbc344132b9012bae6dd53c5efbd57
+Successfully built zipfile38
+Installing collected packages: zipfile38, pytz, watchdog, urllib3, tzlocal, tzdata, typing-extensions, tqdm, tornado, toml, tld, threadpoolctl, tenacity, smmap, six, schedule, rpds-py, regex, pyyaml, pyparsing, pyarrow, protobuf, pillow, packaging, nvidia-nccl-cu12, numpy, narwhals, MarkupSafe, lxml, kiwisolver, joblib, idna, fonttools, cycler, click, charset-normalizer, certifi, cachetools, blinker, babel, attrs, scipy, requests, referencing, python-dateutil, plotly, lxml_html_clean, jinja2, gitdb, courlan, contourpy, xgboost, scikit-learn, pydeck, pandas, matplotlib, jsonschema-specifications, gitpython, dateparser, seaborn, justext, jsonschema, htmldate, trafilatura, altair, streamlit
+Successfully installed MarkupSafe-3.0.2 altair-5.5.0 attrs-25.3.0 babel-2.17.0 blinker-1.9.0 cachetools-5.5.2 certifi-2025.4.26 charset-normalizer-3.4.2 click-8.2.1 contourpy-1.3.2 courlan-1.3.2 cycler-0.12.1 dateparser-1.2.1 fonttools-4.58.1 gitdb-4.0.12 gitpython-3.1.44 htmldate-1.9.3 idna-3.10 jinja2-3.1.6 joblib-1.5.1 jsonschema-4.24.0 jsonschema-specifications-2025.4.1 justext-3.0.2 kiwisolver-1.4.8 lxml-5.4.0 lxml_html_clean-0.4.2 matplotlib-3.10.3 narwhals-1.41.0 numpy-2.2.6 nvidia-nccl-cu12-2.27.3 packaging-24.2 pandas-2.2.3 pillow-11.2.1 plotly-6.1.2 protobuf-6.31.1 pyarrow-20.0.0 pydeck-0.9.1 pyparsing-3.2.3 python-dateutil-2.9.0.post0 pytz-2025.2 pyyaml-6.0.2 referencing-0.36.2 regex-2024.11.6 requests-2.32.3 rpds-py-0.25.1 schedule-1.2.2 scikit-learn-1.6.1 scipy-1.15.3 seaborn-0.13.2 six-1.17.0 smmap-5.0.2 streamlit-1.45.1 tenacity-9.1.2 threadpoolctl-3.6.0 tld-0.13.1 toml-0.10.2 tornado-6.5.1 tqdm-4.67.1 trafilatura-2.0.0 typing-extensions-4.14.0 tzdata-2025.2 tzlocal-5.3.1 urllib3-2.4.0 watchdog-6.0.0 xgboost-3.0.2 zipfile38-0.0.3
+[notice] A new release of pip is available: 24.0 -> 25.1.1
+[notice] To update, run: pip install --upgrade pip
+==> Uploading build...
+==> Uploaded in 24.3s. Compression took 6.6s
+==> Build successful 🎉
+==> Deploying...
+==> Running './startup.sh'
+==> No open ports detected, continuing to scan...
+==> Docs on specifying a port: https://render.com/docs/web-services#port-binding
+Error parsing config toml. This is most likely due to a syntax error in the config.toml file. Please fix it and try again.
+Traceback (most recent call last):
+  File "/opt/render/project/src/.venv/lib/python3.11/site-packages/toml/decoder.py", line 511, in loads
+    ret = decoder.load_line(line, currentlevel, multikey,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/render/project/src/.venv/lib/python3.11/site-packages/toml/decoder.py", line 778, in load_line
+    value, vtype = self.load_value(pair[1], strictly_valid)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/render/project/src/.venv/lib/python3.11/site-packages/toml/decoder.py", line 918, in load_value
+    v = int(v, 0)
+        ^^^^^^^^^
+ValueError: invalid literal for int() with base 0: '$PORT'
+During handling of the above exception, another exception occurred:
+Traceback (most recent call last):
+  File "/opt/render/project/src/.venv/lib/python3.11/site-packages/streamlit/config.py", line 1365, in _update_config_with_toml
+    parsed_config_file = toml.loads(raw_toml)
+                         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/render/project/src/.venv/lib/python3.11/site-packages/toml/decoder.py", line 514, in loads
+    raise TomlDecodeError(str(err), original, pos)
+toml.decoder.TomlDecodeError: invalid literal for int() with base 0: '$PORT' (line 4 column 1 char 45)
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+  You can now view your Streamlit app in your browser.
+  URL: http://0.0.0.0:10000
+==> Your service is live 🎉
